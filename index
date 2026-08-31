@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayssa Begnossi</title>
+</head>
+<body>
+    <h1>Minha primeira pagina</h1>
+    <p>Sou estudante, gosto de aprender coisas novas sobre tecnologia e estou criando minha primeira página web em HTML.</p>
+</p>
+ <h2>Meus Interesses e Hobbies</h2>
+
+    <ul>
+        <li>Ouvir musica</li>
+        <li>Assistir fimes e series</li>
+        <li>cozinhar</li>
+</body>
+</html>
+   
